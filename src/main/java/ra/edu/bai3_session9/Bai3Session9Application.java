@@ -1,0 +1,13 @@
+package ra.edu.bai3_session9;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class Bai3Session9Application {
+
+    public static void main(String[] args) {
+        SpringApplication.run(Bai3Session9Application.class, args);
+    }
+
+}
